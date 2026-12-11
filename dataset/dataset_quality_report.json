@@ -1,0 +1,86 @@
+{
+  "project": "Student Support Ticket Classifier",
+  "generation_seed": 42007,
+  "generation_method": "Deterministic, hand-authored scenario templates with domain-specific slot pools and phrasing/context variations.",
+  "original_dataset": "dataset/original_student_support_tickets.csv",
+  "original_rows": 448,
+  "new_rows": 4000,
+  "new_examples_per_category_target": 1000,
+  "final_rows": 4448,
+  "columns_preserved": [
+    "text",
+    "category",
+    "source"
+  ],
+  "category_distribution": {
+    "academics": {
+      "original_examples": 112,
+      "new_examples": 1000,
+      "final_examples": 1112,
+      "mean_words": 30.37,
+      "median_words": 32.0,
+      "unique_texts": 1112
+    },
+    "hostel": {
+      "original_examples": 112,
+      "new_examples": 1000,
+      "final_examples": 1112,
+      "mean_words": 30.12,
+      "median_words": 32.0,
+      "unique_texts": 1112
+    },
+    "technical_support": {
+      "original_examples": 112,
+      "new_examples": 1000,
+      "final_examples": 1112,
+      "mean_words": 30.08,
+      "median_words": 32.0,
+      "unique_texts": 1112
+    },
+    "administration": {
+      "original_examples": 112,
+      "new_examples": 1000,
+      "final_examples": 1112,
+      "mean_words": 30.72,
+      "median_words": 33.0,
+      "unique_texts": 1112
+    }
+  },
+  "source_distribution": {
+    "synthetic_expansion_v1": 4000,
+    "uploaded_contribution": 240,
+    "project_synthetic": 200,
+    "curated_boundary": 8
+  },
+  "quality_checks": {
+    "normalized_exact_duplicates_in_final": 0,
+    "missing_values": 0,
+    "blank_text_rows": 0,
+    "invalid_category_rows": 0,
+    "new_synthetic_rows": 4000,
+    "ambiguous_evaluation_rows": 100,
+    "irrelevant_evaluation_rows": 100,
+    "near_duplicate_filter": {
+      "method": "character n-gram TF-IDF cosine against the original dataset and full generated candidate pool; candidates with a non-self neighbor at or above threshold are excluded",
+      "threshold": 0.985,
+      "rejected_exact_duplicates": 0,
+      "rejected_near_duplicates_at_threshold": 14,
+      "accepted_before_category_trimming": 9586
+    },
+    "final_nearest_neighbor_audit": {
+      "char_tfidf_nearest_neighbor_max": 0.9806660265997137,
+      "char_tfidf_nearest_neighbor_median": 0.7683818408874826,
+      "rows_with_nearest_similarity_ge_0_90": 609,
+      "rows_with_nearest_similarity_ge_0_95": 122,
+      "method": "TF-IDF cosine similarity over character 3-5 grams (char_wb)"
+    }
+  },
+  "label_quality_note": "New rows are synthetic and assigned labels by their authored scenario and routing policy. Automated validation checks schema, category, duplicates, and text completeness; it is not a substitute for human label review.",
+  "split_leakage_note": "ticket_groups.csv assigns one group ID to each synthetic scenario family. Use a stratified group split (not a plain random row split) so close variants from the same scenario family do not cross train/test.",
+  "global_word_count": {
+    "mean": 30.32,
+    "median": 32.0,
+    "minimum": 5,
+    "maximum": 53
+  }
+}

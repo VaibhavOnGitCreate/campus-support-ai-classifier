@@ -1,0 +1,30 @@
+{
+  "naive_bayes": {
+    "ambiguous_test_cases.csv": {
+      "total_cases": 100,
+      "manual_review_cases": 100,
+      "automatically_classified_cases": 0,
+      "manual_review_rate": 1.0
+    },
+    "irrelevant_test_cases.csv": {
+      "total_cases": 100,
+      "manual_review_cases": 100,
+      "automatically_classified_cases": 0,
+      "manual_review_rate": 1.0
+    }
+  },
+  "logistic_regression": {
+    "ambiguous_test_cases.csv": {
+      "total_cases": 100,
+      "manual_review_cases": 100,
+      "automatically_classified_cases": 0,
+      "manual_review_rate": 1.0
+    },
+    "irrelevant_test_cases.csv": {
+      "total_cases": 100,
+      "manual_review_cases": 100,
+      "automatically_classified_cases": 0,
+      "manual_review_rate": 1.0
+    }
+  }
+}

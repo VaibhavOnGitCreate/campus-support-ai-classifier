@@ -1,0 +1,34 @@
+{
+  "dataset_rows": 4448,
+  "train_rows": 3558,
+  "test_rows": 890,
+  "test_size_actual": 0.20009,
+  "random_state": 42,
+  "stratified": true,
+  "labels": [
+    "academics",
+    "hostel",
+    "technical_support",
+    "administration"
+  ],
+  "split_strategy": "StratifiedGroupKFold",
+  "n_splits": 5,
+  "selected_fold": 0,
+  "group_aware": true,
+  "group_count": 608,
+  "train_group_count": 486,
+  "test_group_count": 122,
+  "train_test_group_overlap": 0,
+  "train_category_counts": {
+    "academics": 890,
+    "administration": 889,
+    "hostel": 889,
+    "technical_support": 890
+  },
+  "test_category_counts": {
+    "academics": 222,
+    "administration": 223,
+    "hostel": 223,
+    "technical_support": 222
+  }
+}

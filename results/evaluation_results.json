@@ -1,0 +1,152 @@
+{
+  "naive_bayes": {
+    "accuracy": 0.9898876404494382,
+    "macro_f1": 0.9898844764707304,
+    "classification_report": {
+      "academics": {
+        "precision": 0.9822222222222222,
+        "recall": 0.9954954954954955,
+        "f1-score": 0.9888143176733781,
+        "support": 222.0
+      },
+      "hostel": {
+        "precision": 1.0,
+        "recall": 0.9955156950672646,
+        "f1-score": 0.9977528089887641,
+        "support": 223.0
+      },
+      "technical_support": {
+        "precision": 0.9954128440366973,
+        "recall": 0.9774774774774775,
+        "f1-score": 0.9863636363636363,
+        "support": 222.0
+      },
+      "administration": {
+        "precision": 0.9822222222222222,
+        "recall": 0.9910313901345291,
+        "f1-score": 0.9866071428571429,
+        "support": 223.0
+      },
+      "accuracy": 0.9898876404494382,
+      "macro avg": {
+        "precision": 0.9899643221202854,
+        "recall": 0.9898800145436917,
+        "f1-score": 0.9898844764707303,
+        "support": 890.0
+      },
+      "weighted avg": {
+        "precision": 0.9899668991741973,
+        "recall": 0.9898876404494382,
+        "f1-score": 0.9898896348964658,
+        "support": 890.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        221,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        222,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        217,
+        3
+      ],
+      [
+        2,
+        0,
+        0,
+        221
+      ]
+    ],
+    "labels": [
+      "academics",
+      "hostel",
+      "technical_support",
+      "administration"
+    ]
+  },
+  "logistic_regression": {
+    "accuracy": 0.9887640449438202,
+    "macro_f1": 0.9887612414260658,
+    "classification_report": {
+      "academics": {
+        "precision": 0.9733333333333334,
+        "recall": 0.9864864864864865,
+        "f1-score": 0.9798657718120806,
+        "support": 222.0
+      },
+      "hostel": {
+        "precision": 0.9955357142857143,
+        "recall": 1.0,
+        "f1-score": 0.9977628635346756,
+        "support": 223.0
+      },
+      "technical_support": {
+        "precision": 0.990990990990991,
+        "recall": 0.990990990990991,
+        "f1-score": 0.990990990990991,
+        "support": 222.0
+      },
+      "administration": {
+        "precision": 0.9954337899543378,
+        "recall": 0.9775784753363229,
+        "f1-score": 0.9864253393665159,
+        "support": 223.0
+      },
+      "accuracy": 0.9887640449438202,
+      "macro avg": {
+        "precision": 0.9888234571410941,
+        "recall": 0.9887639882034501,
+        "f1-score": 0.9887612414260658,
+        "support": 890.0
+      },
+      "weighted avg": {
+        "precision": 0.9888384263432939,
+        "recall": 0.9887640449438202,
+        "f1-score": 0.9887687309991545,
+        "support": 890.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        219,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        223,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        220,
+        0
+      ],
+      [
+        4,
+        1,
+        0,
+        218
+      ]
+    ],
+    "labels": [
+      "academics",
+      "hostel",
+      "technical_support",
+      "administration"
+    ]
+  }
+}

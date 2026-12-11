@@ -1,0 +1,10 @@
+text,actual_category,predicted_category,confidence
+The examination form is blocked because my course attendance has not been updated.,academics,administration,0.4307163496098948
+"Bus route change request for the new sem, the old stop is too far from my home",administration,academics,0.486019417197983
+Smartcard recharge for canteen not reflecting in my balance,administration,academics,0.42086272600631036
+Classroom mic is giving feedback noise and the faculty can't teach properly,technical_support,academics,0.4482097751438458
+"The geyser in my bathroom gives electric shocks, please fix urgently",hostel,technical_support,0.3747284555331998
+The examination software closes during its system check before the test can begin.,technical_support,academics,0.5013731325854767
+I would appreciate help with this matter. The student dashboard rejects my PPTX upload even though the file is within the stated size limit.,technical_support,administration,0.7453183816646183
+Please help me with this issue. The university email rejects my ZIP upload even though the file is within the stated size limit.,technical_support,administration,0.6755784520088024
+The digital library rejects my CSV upload even though the file is within the stated size limit.,technical_support,administration,0.5936474537617372

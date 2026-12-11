@@ -1,0 +1,11 @@
+{
+  "dataset_sha256": "6d6c69a120acce95c70561c38164b35181b1b3809cffe6ee98460e62df2c6b16",
+  "dataset_rows": 4448,
+  "random_state": 42,
+  "test_size": 0.2,
+  "split_strategy": "StratifiedGroupKFold",
+  "models": {
+    "naive_bayes": "naive_bayes.joblib",
+    "logistic_regression": "logistic_regression.joblib"
+  }
+}

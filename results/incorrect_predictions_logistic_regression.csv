@@ -1,0 +1,11 @@
+text,actual_category,predicted_category,confidence
+"I have two exams on the same day morning and afternoon, can one be rescheduled?",academics,technical_support,0.36945454645498627
+Fine collected for late library book was wrongly added to my fee statement,administration,academics,0.3547963447554275
+I cannot select an elective because its prerequisite is unclear.,academics,technical_support,0.3076911040575182
+"Bus route change request for the new sem, the old stop is too far from my home",administration,academics,0.39861547806785785
+Smartcard recharge for canteen not reflecting in my balance,administration,academics,0.384652962400135
+Classroom mic is giving feedback noise and the faculty can't teach properly,technical_support,academics,0.38481161907449823
+I need to get my parking sticker changed because I got a new vehicle,administration,academics,0.2822322725918328
+My revaluation request for Microprocessors has not received a decision after ten working days.,academics,administration,0.33366895413741066
+The examination software closes during its system check before the test can begin.,technical_support,academics,0.4166071342404853
+I am raising a ticket about this. My request to pay the hostel charge in instalments is awaiting approval from the accounts section.,administration,hostel,0.36349918564304873

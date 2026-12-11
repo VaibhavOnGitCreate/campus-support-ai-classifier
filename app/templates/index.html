@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Support Ticket Classifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="hero">
+            <div class="brand-mark">SS</div>
+            <p class="eyebrow">GDG ON CAMPUS · VIT BHOPAL</p>
+            <h1>Student Support<br><span>Ticket Classifier</span></h1>
+            <p class="hero-copy">Describe your issue. The classifier suggests the department that should handle it and flags uncertain requests for human review.</p>
+        </header>
+
+        <section class="panel form-panel" aria-labelledby="form-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">NEW REQUEST</p>
+                    <h2 id="form-heading">Classify a student ticket</h2>
+                </div>
+                <span class="status-dot">LOCAL ML</span>
+            </div>
+
+            <form action="{{ url_for('predict_form') }}" method="post">
+                <label for="model_name">Classification model</label>
+                <select id="model_name" name="model_name">
+                    {% for value, label in model_options.items() %}
+                    <option value="{{ value }}" {% if selected_model == value %}selected{% endif %}>{{ label }}</option>
+                    {% endfor %}
+                </select>
+
+                <label for="ticket_text">Student complaint or query</label>
+                <textarea id="ticket_text" name="ticket_text" rows="5" maxlength="1500" placeholder="Example: The Wi-Fi in my hostel room disconnects every few minutes." required>{{ ticket_text }}</textarea>
+                <div class="form-footnote"><span>Use a complete sentence for better results.</span><span>Max 1,500 characters</span></div>
+                <button type="submit">Classify request <span aria-hidden="true">→</span></button>
+            </form>
+            {% if error %}<div class="alert alert-error" role="alert">{{ error }}</div>{% endif %}
+        </section>
+
+        {% if result %}
+        <section class="panel result-panel" aria-live="polite">
+            <div class="result-topline">
+                <p class="eyebrow">CLASSIFICATION RESULT</p>
+                {% if result.manual_review %}
+                <span class="review-pill">Manual review required</span>
+                {% else %}
+                <span class="success-pill">Automatically classified</span>
+                {% endif %}
+            </div>
+            <div class="prediction-grid">
+                <div>
+                    <p class="muted-label">Suggested department</p>
+                    <h2 class="predicted-category">{{ result.predicted_category.replace('_', ' ').title() }}</h2>
+                </div>
+                <div class="confidence-box">
+                    <strong>{{ "%.1f"|format(result.confidence * 100) }}%</strong>
+                    <span>Model confidence</span>
+                </div>
+            </div>
+            <div class="reason-box">
+                <strong>Routing note</strong>
+                <p>{{ result.review_reason }}</p>
+            </div>
+
+            <div class="probability-section">
+                <h3>Category probabilities</h3>
+                {% for category, probability in probability_rows %}
+                <div class="probability-row">
+                    <div class="probability-label"><span>{{ category.replace('_', ' ').title() }}</span><b>{{ "%.1f"|format(probability * 100) }}%</b></div>
+                    <div class="meter"><span style="width: {{ (probability * 100)|round(1) }}%"></span></div>
+                </div>
+                {% endfor %}
+            </div>
+            <p class="disclaimer">This is an ML-assisted routing suggestion, not a final administrative decision. Requests marked for manual review should be checked by a staff member.</p>
+        </section>
+        {% endif %}
+
+        <footer>
+            <span>Student Support Ticket Classifier</span>
+            <span>Powered by TF-IDF · Naive Bayes · Logistic Regression</span>
+        </footer>
+    </main>
+</body>
+</html>

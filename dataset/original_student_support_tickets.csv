@@ -1,0 +1,449 @@
+text,category,source
+"Need bonafide certificate for education loan, bank wants it by Monday",administration,uploaded_contribution
+"Lift in the boys hostel is stuck again, we climb 6 floors with luggage",hostel,uploaded_contribution
+The academic calendar does not mention the revised project submission date.,academics,project_synthetic
+"Hostel room window latch is broken, security risk",hostel,uploaded_contribution
+The ceiling fan in my room is not working.,hostel,project_synthetic
+My revaluation request for the mathematics paper has no update.,academics,project_synthetic
+The faculty member has not responded to my academic doubt.,academics,project_synthetic
+The library website search function returns an error.,technical_support,project_synthetic
+"Not received hostel fee receipt after online payment, transaction was successful",administration,uploaded_contribution
+I need a letter for internship stating I am a bona fide student of 3rd year,administration,uploaded_contribution
+The hostel gate register has an incorrect visitor entry.,hostel,project_synthetic
+The dining hall is serving dinner later than the announced time.,hostel,project_synthetic
+Antivirus licence on the lab PC expired and system shows security warning,technical_support,uploaded_contribution
+How long does the character certificate take? I have a job offer pending.,administration,uploaded_contribution
+Is it possible to have my project viva rescheduled due to a family emergency?,academics,uploaded_contribution
+The room door lock jammed and I had to wait outside for 2 hours,hostel,uploaded_contribution
+The browser shows a certificate warning on the university site.,technical_support,project_synthetic
+Washing machines in the hostel are out of order for 5 days,hostel,uploaded_contribution
+Please clarify which units are included for the mid sem of Compiler Design,academics,uploaded_contribution
+The software license on the engineering lab computer has expired.,technical_support,project_synthetic
+The hostel mess served food that was not properly cooked.,hostel,project_synthetic
+I need a clarification about the minimum marks required to pass this subject.,academics,project_synthetic
+The practical examination venue is not mentioned in the notice.,academics,project_synthetic
+Can I take an additional elective to meet my credit requirement?,academics,project_synthetic
+The washing machine in the common laundry room is out of order.,hostel,project_synthetic
+The practical exam slot got changed without notice. I have a clash with another subject lab.,academics,uploaded_contribution
+My refund request is awaiting approval from the accounts office.,administration,project_synthetic
+The examination form is blocked because my course attendance has not been updated.,academics,project_synthetic
+"Exam hall seating plan not uploaded yet, exam is tomorrow morning",academics,uploaded_contribution
+My roommate has moved out but the room inventory has not been updated.,hostel,project_synthetic
+The projector connected to the classroom computer is not detected.,technical_support,project_synthetic
+Quiz 2 was held on a date not mentioned in the schedule. Many students missed it.,academics,uploaded_contribution
+The new syllabus has topics that were not covered in class.,academics,project_synthetic
+"Need the migration certificate by next week, joining a new college abroad",administration,uploaded_contribution
+The online payment page freezes before confirmation.,technical_support,project_synthetic
+"Apply for scholarship verification at the dean office, what documents are needed?",administration,uploaded_contribution
+"Two of my end sem exams are scheduled at the same time on 14th, please advise",academics,uploaded_contribution
+My project evaluation slot clashes with another examination.,academics,project_synthetic
+"Hostel guest visiting rule is unclear, my parents are coming this weekend, who approves?",hostel,uploaded_contribution
+Fan in room 405 making loud noise and wobbling,hostel,uploaded_contribution
+"My room has no cupboard or lock, I was promised one at allotment",hostel,uploaded_contribution
+"The housekeeping team marked my room as cleaned, but nobody entered the room.",hostel,curated_boundary
+My tuition fee payment receipt has not been issued.,administration,project_synthetic
+The mess has not provided the dietary option approved in my accommodation request.,hostel,curated_boundary
+Can't connect to VPN even after installing the new client,technical_support,uploaded_contribution
+"I have two exams on the same day morning and afternoon, can one be rescheduled?",academics,uploaded_contribution
+My course completion status is incorrect on the semester report.,academics,project_synthetic
+I was assigned a tutorial section that clashes with a compulsory laboratory.,academics,curated_boundary
+The student portal displays a server error when I sign in.,technical_support,project_synthetic
+The water purifier near the common room is showing a service light.,hostel,project_synthetic
+My category certificate upload is marked pending despite office submission.,administration,project_synthetic
+"Scholarship renewal form needs principal signature, how do I get it?",administration,uploaded_contribution
+"Bonafide for passport application, need it within two days",administration,uploaded_contribution
+Email says my mailbox quota is exceeded but I deleted all mails,technical_support,uploaded_contribution
+I need a duplicate copy of my provisional degree certificate.,administration,project_synthetic
+"No hot food after 9pm, only the canteen has stuff and it's very expensive",hostel,uploaded_contribution
+I need an official letter confirming my current enrollment status.,administration,project_synthetic
+"I'm unable to reset my ERP password, the link sent to my email shows expired",technical_support,uploaded_contribution
+The access card reader at my hostel entrance is damaged.,technical_support,project_synthetic
+The common room television has no picture.,hostel,project_synthetic
+My hostel maintenance complaint has not been resolved.,hostel,project_synthetic
+There's no electricity socket working near my study table,hostel,uploaded_contribution
+"Mid sem answer sheet show me please, I think my marks were added wrongly",academics,uploaded_contribution
+The student portal does not save changes to my profile.,technical_support,project_synthetic
+The learning management system keeps logging me out.,technical_support,project_synthetic
+"We need a reschedule for the quiz, half the class is outstation for a competition",academics,uploaded_contribution
+Request for a character certificate in the format provided by the embassy,administration,uploaded_contribution
+"cant login to ERP, says invalid user but I used the same pwd yesterday",technical_support,uploaded_contribution
+I was marked absent in the lab even though I did the experiments. Prof refuses to correct.,academics,uploaded_contribution
+Please link my new phone number to the ERP and email account,technical_support,uploaded_contribution
+The drinking water cooler on my floor is broken.,hostel,project_synthetic
+I want to know my rank in the class after the semester results,academics,uploaded_contribution
+I need approval to change my project guide.,academics,project_synthetic
+"Warden office says approval pending for my night out, but I submitted it 2 days ago",hostel,uploaded_contribution
+I need my attendance shortage reviewed before the examination form closes.,academics,project_synthetic
+There is water leakage near my hostel room ceiling.,hostel,project_synthetic
+Smartboard pen and software not installed in the new classroom,technical_support,uploaded_contribution
+eduroam keeps rejecting my pwd even after reset,technical_support,uploaded_contribution
+"bus pass renewal for next sem, where to apply?",administration,uploaded_contribution
+My account is showing 'access denied' on the placement portal,technical_support,uploaded_contribution
+"Hostel check-in time is 9pm but I get back at 9:30 after my part-time classes, can I get special permission?",hostel,uploaded_contribution
+The hostel network connection drops whenever several devices are connected.,technical_support,project_synthetic
+The marks for question three were not included in my answer sheet total.,academics,project_synthetic
+Fine collected for late library book was wrongly added to my fee statement,administration,uploaded_contribution
+The hostel common kitchen has been locked during its announced opening hours.,hostel,curated_boundary
+Internal marks of the seminar are not matching with the evaluation sheet,academics,uploaded_contribution
+Lab computers keep restarting while compiling programs,technical_support,uploaded_contribution
+A broken window pane in the hostel corridor needs repair.,hostel,project_synthetic
+Late fee waiver application for a student with medical condition,administration,uploaded_contribution
+My hostel room has an electrical socket that is sparking.,hostel,project_synthetic
+I need a bonafide certificate for an official application.,administration,project_synthetic
+I cannot register for the lab because the theory course is not showing as complete.,academics,project_synthetic
+The university app is stuck on the loading screen after its latest update.,technical_support,project_synthetic
+Need a certified marksheet for 5th sem for the passport office,administration,uploaded_contribution
+Please explain the grading policy used for this course.,academics,project_synthetic
+The office has entered the wrong amount against my scholarship credit.,administration,project_synthetic
+Teacher declined my request to switch from section A to section B for electives,academics,uploaded_contribution
+Bathrooms on the 2nd floor have no running water since morning,hostel,uploaded_contribution
+My room allocation is missing from the hostel list.,hostel,project_synthetic
+"Hostel fee paid twice by mistake, please process refund",administration,uploaded_contribution
+My end semester result is missing from the academic portal.,academics,project_synthetic
+"Mess menu hasn't changed in 2 weeks, same dal and rice everyday",hostel,uploaded_contribution
+Provisional degree certificate application status?,administration,uploaded_contribution
+"I forgot to fill the exam form for backlog paper, can I still apply?",academics,uploaded_contribution
+"Lost my ID card near the library, need duplicate issued asap",administration,uploaded_contribution
+My admission receipt is missing from the documents issued at joining.,administration,project_synthetic
+The printer connected to the lab computer is not responding.,technical_support,project_synthetic
+Re-exam for the lab practical was promised but no date has been announced,academics,uploaded_contribution
+The online class video is buffering continuously.,technical_support,project_synthetic
+My student status letter has an incorrect date of admission.,administration,project_synthetic
+The syllabus uploaded for this subject is from an older semester.,academics,project_synthetic
+Grade card shows F in a subject I cleared in the supplementary exam,academics,uploaded_contribution
+"Attn shortage in DBMS, I have 68%. What is the procedure for condonation?",academics,uploaded_contribution
+Sewage smell coming from the bathroom in block F,hostel,uploaded_contribution
+My room key and cupboard lock need replacement.,hostel,project_synthetic
+Zero network inside the seminar hall. We have a hybrid conference there tomorrow.,technical_support,uploaded_contribution
+The online class link for today's lecture is missing from the course page.,academics,project_synthetic
+Email id not receiving any mails from the department since Monday,technical_support,uploaded_contribution
+I need an official transcript for an internship application.,administration,project_synthetic
+A ceiling light is flickering in the corridor outside my room.,hostel,project_synthetic
+"The ERP attendance page is not loading for me, only for me. Others can see theirs.",technical_support,uploaded_contribution
+The administration office has not issued my enrollment letter.,administration,project_synthetic
+Parking pass sticker for my bike has not been issued yet,administration,uploaded_contribution
+I submitted my original documents but have not received an acknowledgement.,administration,project_synthetic
+I was marked absent even though I attended the class.,academics,project_synthetic
+The name on my provisional admission letter is incorrect.,administration,project_synthetic
+OD for the inter-college fest not reflecting in my attendance record. Prof says it is not in the system.,academics,uploaded_contribution
+"My attendance is 71% because of the NSS camp, OD letter was submitted but not updated. Can the prof please look into it?",academics,uploaded_contribution
+The student email storage quota warning appears even after deleting files.,technical_support,project_synthetic
+I cannot select an elective because its prerequisite is unclear.,academics,project_synthetic
+The faculty portal shows the wrong batch for my elective class.,academics,project_synthetic
+I need to report a damaged chair in my hostel room.,hostel,project_synthetic
+I need an official conduct certificate from the institute.,administration,project_synthetic
+"Bedbugs found in my mattress, need immediate replacement and fumigation",hostel,uploaded_contribution
+I cannot upload a PDF file to the assignment portal.,technical_support,project_synthetic
+Can I attend the makeup test? I was on medical leave during the quiz,academics,uploaded_contribution
+Bank challan for fee payment not accepted at the cash counter,administration,uploaded_contribution
+I need a fee structure letter with the university seal.,administration,project_synthetic
+I want to request a change to my hostel room allotment.,hostel,project_synthetic
+I have not received the refund after cancelling my admission.,administration,project_synthetic
+Gate pass for going home this weekend is pending with warden since morning,hostel,uploaded_contribution
+Requesting an extension for the hostel room vacation during summer break,hostel,uploaded_contribution
+"Prof gave us 20 questions for Monday and the quiz is also Monday, is this fine?",academics,uploaded_contribution
+I need permission for a late hostel entry this evening.,hostel,project_synthetic
+"Scholarship amount not credited, documents already verified last month",administration,uploaded_contribution
+Re-evaluation result of Physics paper is still not declared,academics,uploaded_contribution
+My scholarship application is missing the institute verification stamp.,administration,project_synthetic
+"Smart board in the classroom is touching on its own, can't use it for teaching",technical_support,uploaded_contribution
+Will the exam be open book? Faculty gave contradicting answers.,academics,uploaded_contribution
+Microphone in seminar hall not working during our presentation rehearsal,technical_support,uploaded_contribution
+The university website is unavailable on my laptop.,technical_support,project_synthetic
+My phone cannot install the latest version of the university application.,technical_support,project_synthetic
+"Course withdrawal deadline is tomorrow, how do I drop Cloud Computing?",academics,uploaded_contribution
+The exam portal will not accept my course selection for the next term.,academics,project_synthetic
+"Need more time to submit the lab record, was on sick leave",academics,uploaded_contribution
+There is a bad smell coming from the drain beside my hostel block.,hostel,project_synthetic
+I want to withdraw from an optional course before the deadline.,academics,project_synthetic
+Wifi MAC address registration page not loading for new device,technical_support,uploaded_contribution
+I want to update the emergency contact details in my student file.,administration,project_synthetic
+"University email id locked after 3 wrong tries, need reset",technical_support,uploaded_contribution
+The grade shown for my data structures course is incorrect.,academics,project_synthetic
+The attendance application is not syncing data.,technical_support,project_synthetic
+"Request to change my roommate, we have totally different sleep schedules",hostel,uploaded_contribution
+Student mail password reset link is not working,technical_support,uploaded_contribution
+The campus computer lab desktop will not start.,technical_support,project_synthetic
+The department has not approved my subject change request.,academics,project_synthetic
+"New laptop is not able to join the university network, need IT team to whitelist",technical_support,uploaded_contribution
+Smoke from the mess kitchen exhaust enters first floor rooms,hostel,uploaded_contribution
+"Hello, my university email isn't syncing on my phone mail app",technical_support,uploaded_contribution
+"Wifi not working in Lab 3, we are not able to run our cloud demo",technical_support,uploaded_contribution
+Can I shift to the Tuesday lab batch? Wednesday clashes with my tutorial.,academics,uploaded_contribution
+"Cannot open ERP on Chrome, it redirects to a page that says certificate error",technical_support,uploaded_contribution
+The question paper had topics outside syllabus. Can there be a grace mark review?,academics,uploaded_contribution
+Exam hall ticket has the wrong subject code for Maths III,academics,uploaded_contribution
+Licensed Autodesk software expired on lab PCs,technical_support,uploaded_contribution
+The campus printer queue is frozen and jobs are not printing.,technical_support,project_synthetic
+The portal logs me out whenever I open the fee payment section.,technical_support,project_synthetic
+"Assignment 3 deadline extension request, I was admitted to hospital last week",academics,uploaded_contribution
+The registrar's office has not issued my transfer certificate.,administration,project_synthetic
+There's a leak in the ceiling of my room whenever it rains,hostel,uploaded_contribution
+Wi-Fi OTP login page keeps looping and never gets me online,technical_support,uploaded_contribution
+My room is missing the study table listed in the inventory.,hostel,project_synthetic
+My semester examination registration is not going through.,academics,project_synthetic
+The hot plate in my room tripped the main switch for the whole floor,hostel,uploaded_contribution
+"Student email storage full, cannot receive internship offer letters",technical_support,uploaded_contribution
+The bathroom tap in my block is continuously leaking.,hostel,project_synthetic
+"Need official transcript sent directly to WES, urgent for my application",administration,uploaded_contribution
+"My CAT-2 marks are less than what I expected, how do I apply for re-evaluation?",academics,uploaded_contribution
+The class schedule does not include the revised lecture timing.,academics,project_synthetic
+The accounts office has not acknowledged my demand draft.,administration,project_synthetic
+The lecture recording for the networking module has no audio.,academics,project_synthetic
+My name is misspelled on the university records.,administration,project_synthetic
+The mess menu is not displaying the updated weekly meals.,hostel,project_synthetic
+"Bus route change request for the new sem, the old stop is too far from my home",administration,uploaded_contribution
+The campus network is reachable but the DNS lookup fails.,technical_support,project_synthetic
+The window in my room does not close properly during rain.,hostel,project_synthetic
+The deadline for submitting my scholarship documents is unclear.,administration,project_synthetic
+"My scholarship letter has the wrong bank account digits, who corrects this?",administration,uploaded_contribution
+The water supply in my hostel room has stopped.,hostel,project_synthetic
+"Request duplicate ID card, mine got damaged in the washing machine",administration,uploaded_contribution
+Printer in the computer lab isn't connecting to any system,technical_support,uploaded_contribution
+The amount printed on my hostel fee receipt is incorrect.,administration,project_synthetic
+"Lab PCs can't open the licensed MATLAB, says license server unreachable",technical_support,uploaded_contribution
+"Corridor light outside my room is always on, can't sleep",hostel,uploaded_contribution
+Requesting shift to a ground floor room due to leg injury,hostel,uploaded_contribution
+The lift in my hostel building is not operating.,hostel,project_synthetic
+My mattress has not been replaced after repeated requests.,hostel,project_synthetic
+Stipend and scholarship disbursement list does not have my name,administration,uploaded_contribution
+The university has not processed my caution money refund.,administration,project_synthetic
+Common room TV and geyser not functioning in block B,hostel,uploaded_contribution
+My two factor authentication code is not being accepted.,technical_support,project_synthetic
+I need to know whether laboratory attendance counts toward the course minimum.,academics,project_synthetic
+I cannot reset my university account password.,technical_support,project_synthetic
+"Drinking water RO purifier in A block is dead, water tastes bad",hostel,uploaded_contribution
+I cannot access the digital library from an off-campus network.,technical_support,project_synthetic
+"Water supply is cut every morning from 6 to 9, hard to get ready for classes",hostel,uploaded_contribution
+My migration certificate request has no status update.,administration,project_synthetic
+Do I need to retake the course if I have 72% attendance? Please advise.,academics,uploaded_contribution
+My admission category is incorrect in the university database.,administration,project_synthetic
+I was assigned a project topic outside the approved course list.,academics,project_synthetic
+Our floor washing machine ate my clothes and the hostel office says no refund,hostel,uploaded_contribution
+Is there a way to audit a course without credits? Interested in the NLP elective.,academics,uploaded_contribution
+Warden isn't approving my late gate pass for the hackathon tonight,hostel,uploaded_contribution
+My internal assessment marks do not match the marks I received.,academics,project_synthetic
+"Sir, my project review got clubbed with another exam, kindly allow a different date",academics,uploaded_contribution
+I need a temporary room because maintenance work is happening in mine.,hostel,project_synthetic
+The shower in the second-floor bathroom has very low pressure.,hostel,project_synthetic
+The university website displays a certificate error on every browser.,technical_support,project_synthetic
+The exhaust fan in the shared bathroom has stopped working.,hostel,project_synthetic
+I need to update my permanent address in the student records.,administration,project_synthetic
+Someone has taken my bed linen from the laundry bags,hostel,uploaded_contribution
+"We want to change our project group, one member is not contributing at all",academics,uploaded_contribution
+The portal shows a technical error when I try to view my hall ticket.,technical_support,project_synthetic
+My application for a name correction is awaiting document approval.,administration,project_synthetic
+Cleaning staff does not clean our floor washroom regularly,hostel,uploaded_contribution
+Need caste certificate attestation from the registrar office for scholarship form,administration,uploaded_contribution
+The faculty for Operating Systems is always late and rushes through topics,academics,uploaded_contribution
+Laundry guy has not returned my clothes for a week,hostel,uploaded_contribution
+Need fee structure document for the next academic year for my sponsor,administration,uploaded_contribution
+Mess timing changed without notice and I missed dinner for three days,hostel,uploaded_contribution
+Smartcard recharge for canteen not reflecting in my balance,administration,uploaded_contribution
+My credit points are calculated incorrectly on the semester record.,academics,project_synthetic
+The examination timetable lists the wrong subject code.,academics,project_synthetic
+Software for the CAD lab not installed even though course started,technical_support,uploaded_contribution
+"My quiz marks of unit 2 are not on the portal, prof says submitted already",academics,uploaded_contribution
+"Fee paid last week but ERP still shows due, I can't download hall ticket",administration,uploaded_contribution
+"Unit test marks were wrongly totalled, I scored 38 and it shows 28",academics,uploaded_contribution
+I want to correct my date of birth on the admission record.,administration,project_synthetic
+"Mosquito problem in the hostel, need fogging at the earliest",hostel,uploaded_contribution
+Anyone to help with the lost and found? My ID card and wallet are missing.,administration,uploaded_contribution
+The department has listed me in the wrong tutorial group.,academics,project_synthetic
+portal showing blank page after login on mobile,technical_support,uploaded_contribution
+"Faculty marked me absent though I was present in class, please correct the record",academics,uploaded_contribution
+Need a no dues certificate for final year clearance,administration,uploaded_contribution
+Request a letter of recommendation request form from the registrar,administration,uploaded_contribution
+I receive an error when trying to upload my assignment document.,technical_support,project_synthetic
+"Honestly the faculty isn't responding to emails, I need clarity on the project rubric",academics,uploaded_contribution
+Roommate keeps playing loud music till 2am even after I asked him multiple times,hostel,uploaded_contribution
+Transport fee paid but bus pass still shows pending,administration,uploaded_contribution
+"Final year project report format has changed again, which template should I follow?",academics,uploaded_contribution
+My fee concession approval letter contains the wrong semester.,administration,project_synthetic
+I need to know which forms are required to collect my original certificates.,administration,project_synthetic
+"Sem timetable shows two classes in the same hour, which one should I attend?",academics,uploaded_contribution
+Hall ticket download page on the exam portal throws a 404 error,technical_support,uploaded_contribution
+Prof is not covering topics from unit 4 but they are in the syllabus. Will this be asked in exam?,academics,uploaded_contribution
+"Biometric attendance machine not syncing my fingerprint, shows unregistered",technical_support,uploaded_contribution
+"Scholarship verification is stuck because bank passbook scan is rejected, how do I resubmit?",administration,uploaded_contribution
+"Fee receipt has wrong enrollment number, I need correction before scholarship deadline",administration,uploaded_contribution
+"Scholarship verification pending since August, the portal shows 'under review' only",administration,uploaded_contribution
+There is a mosquito problem around the hostel building.,hostel,project_synthetic
+The professor has not shared the notes for this week's lecture.,academics,project_synthetic
+The hostel laundry collection has not returned my clothes.,hostel,project_synthetic
+ERP shows 500 error every time I open the fee section,technical_support,uploaded_contribution
+Can you tell me how to apply for a branch change after the first year?,academics,uploaded_contribution
+The helpdesk ticket page is not submitting my request.,technical_support,project_synthetic
+"My course instructor says my assignment is missing, but I have the submission receipt.",academics,project_synthetic
+"There's a stray dog problem near the hostel gate, scared to go out at night",hostel,uploaded_contribution
+"Switching from room 201 to a different block due to harassment, need warden help",hostel,uploaded_contribution
+"Request for extension of the fee payment date, my scholarship amount is delayed",administration,uploaded_contribution
+The online examination browser is displaying a blank window.,technical_support,project_synthetic
+Does attendance from guest lectures count towards the 75% requirement?,academics,uploaded_contribution
+The hot water facility is unavailable in the morning.,hostel,project_synthetic
+"Food in the mess is always cold and tasteless, can we change the vendor?",hostel,uploaded_contribution
+"The ERP says 'session expired' immediately after login, tried 5 browsers",technical_support,uploaded_contribution
+The scholarship document verification is still pending.,administration,project_synthetic
+Classroom mic is giving feedback noise and the faculty can't teach properly,technical_support,uploaded_contribution
+The QR code scanner in the campus application is failing.,technical_support,project_synthetic
+Hostel fee receipt is missing the mess charges breakup,administration,uploaded_contribution
+The software installed in the computer lab needs an update.,technical_support,project_synthetic
+"Mattress in my room is torn and very old, please replace",hostel,uploaded_contribution
+The security guard is not recording visitor details at the hostel gate.,hostel,project_synthetic
+Education loan NOC needed from the accounts section,administration,uploaded_contribution
+The warden has not confirmed my overnight leave request.,hostel,project_synthetic
+The housekeeping staff skipped my floor today.,hostel,project_synthetic
+I have not received confirmation of my hostel fee payment.,administration,project_synthetic
+My student email account is not receiving messages.,technical_support,project_synthetic
+The password reset link says it has expired immediately after I receive it.,technical_support,project_synthetic
+Please check why my practical marks are absent from the semester result.,academics,project_synthetic
+I need an official fee-paid statement for an education loan.,administration,project_synthetic
+Please let me know the last date for course add/drop for this semester,academics,uploaded_contribution
+"Cockroaches in my room and mess, pest control needed",hostel,uploaded_contribution
+Need a certified copy of my 10th class bonafide from the admin block,administration,uploaded_contribution
+The university record still shows my old correspondence address.,administration,project_synthetic
+The university has not updated my submitted address proof.,administration,project_synthetic
+I want to change my lab batch because my project meetings are in the same slot,academics,uploaded_contribution
+Transcript request for 4 semesters to be couriered to the US,administration,uploaded_contribution
+"Photocopy of my previous sem marksheet attested by the office, needed urgently",administration,uploaded_contribution
+The office has not confirmed receipt of my submitted documents.,administration,project_synthetic
+The administration desk has not updated my submitted bank details.,administration,project_synthetic
+The water dispenser beside the hostel lift is leaking and the floor is slippery.,hostel,curated_boundary
+The lab server is down and nobody in IT is picking up,technical_support,uploaded_contribution
+Bathroom doors in the third floor do not lock properly,hostel,uploaded_contribution
+"Prof is giving back to back assignments with the same deadline, it's impossible to finish all",academics,uploaded_contribution
+"I booked a single room but allotted a shared one, please check my allotment",hostel,uploaded_contribution
+The lab computer cannot detect the keyboard connected to it.,technical_support,project_synthetic
+"VPN not connecting from home, need it for accessing MATLAB license",technical_support,uploaded_contribution
+"Fee receipt shows 45,000 but I paid 52,000 at the bank counter. Please correct the receipt.",administration,uploaded_contribution
+Two mandatory lectures are scheduled at the same time.,academics,project_synthetic
+"Late fee was charged although I paid before the deadline, receipt attached",administration,uploaded_contribution
+Face recognition gate at the hostel isn't recognising me since I changed my hairstyle,technical_support,uploaded_contribution
+Need a fee paid certificate for the income tax filing of my parents,administration,uploaded_contribution
+The hostel notice board still shows last month's duty roster.,hostel,project_synthetic
+I submitted the wrong assignment file and need permission to replace it.,academics,project_synthetic
+"Hi, the video lecture portal asks for a licence code every time I log in",technical_support,uploaded_contribution
+ERP shows my subject registration as incomplete even though I paid. Need help.,administration,uploaded_contribution
+The hostel Wi Fi password notice is outdated and residents cannot connect.,technical_support,project_synthetic
+My assignment submission is recorded as late even though I uploaded it on time.,academics,project_synthetic
+The Wi Fi signal in my hostel block is very weak.,technical_support,project_synthetic
+"There is a big hole in the wall of the room, rats are coming in",hostel,uploaded_contribution
+projector remote missing and no one in the lab can switch it on,technical_support,uploaded_contribution
+Two girls in my room are fighting about the study table and its getting uncomfortable,hostel,uploaded_contribution
+"I want to add Machine Learning course, seats full in my slot",academics,uploaded_contribution
+There is excessive noise in the room next door late at night.,hostel,project_synthetic
+"Room lights flickering in the whole corridor, probably a wiring issue",hostel,uploaded_contribution
+Hostel caution deposit refund not yet received,administration,uploaded_contribution
+Water heater in room 312 not working since 3 days,hostel,uploaded_contribution
+"Campus wifi asks me to log in every 30 min on the laptop, so annoying during live classes",technical_support,uploaded_contribution
+I need permission to collect my original certificates.,administration,project_synthetic
+"My CGPA calculation on ERP doesn't match the grade card, prof says it's right on his sheet",academics,uploaded_contribution
+The washroom on my floor needs urgent cleaning.,hostel,project_synthetic
+The professor changed the quiz date but the timetable still shows the old date.,academics,project_synthetic
+My online lecture microphone permission is blocked by the browser.,technical_support,project_synthetic
+The mess card reader is not working at the dining hall entrance.,hostel,project_synthetic
+I need guidance on the process for a name correction request.,administration,project_synthetic
+"Please allow me to drop the elective OE-204, I added it by mistake",academics,uploaded_contribution
+"The mess serves food with no spices, many of us are getting sick",hostel,uploaded_contribution
+I have a clash between a remedial class and my scheduled practical.,academics,project_synthetic
+"LMS video lectures are not playing, only black screen shows",technical_support,uploaded_contribution
+The enrollment number printed on my identity card is incorrect.,administration,project_synthetic
+My examination fee receipt contains an incorrect amount.,administration,project_synthetic
+I have not received the replacement blanket requested from the warden.,hostel,project_synthetic
+I need to get my parking sticker changed because I got a new vehicle,administration,uploaded_contribution
+"Roommate used my stuff without asking and refuses to apologise, I need a different room",hostel,uploaded_contribution
+Kindly issue a bonafide letter mentioning my CGPA for visa application,administration,uploaded_contribution
+"Hostel Wi-Fi in Block C has been dead since last night, can't attend my online lab viva",technical_support,uploaded_contribution
+campus app is crashing when I try to see my timetable,technical_support,uploaded_contribution
+"Bonafide issued last time has an old address, please update",administration,uploaded_contribution
+Room heater not allowed? My roommate and I are freezing and no heater in the room,hostel,uploaded_contribution
+"Exam fee receipt is not matching the amount I paid online, bank deducted twice",administration,uploaded_contribution
+"Fee demand notice shows a hostel fee I already paid in July, please check",administration,uploaded_contribution
+"Lab experiments manual not given and viva is next week, what to prepare?",academics,uploaded_contribution
+"prof didn't accept my late quiz even with a medical doc, what are my options",academics,uploaded_contribution
+"Zoom license for students not working, shows trial expired",technical_support,uploaded_contribution
+"Hostel id card not given yet, security stops me at the gate everyday",administration,uploaded_contribution
+"Smart ID not tapping at the library, it beeps red every time",technical_support,uploaded_contribution
+Bathroom tap in room 218 is broken and flooding the corridor,hostel,uploaded_contribution
+Grade for Data Structures is missing from my sem result,academics,uploaded_contribution
+When will lab internal marks be uploaded? Lab in-charge not responding.,academics,uploaded_contribution
+Mini project guide has not been assigned yet and review date is close,academics,uploaded_contribution
+My account verification code arrives after it has already expired.,technical_support,project_synthetic
+I need an academic progress statement for a scholarship application.,academics,project_synthetic
+"Application for Transfer Certificate, I am leaving the institute after 2nd year",administration,uploaded_contribution
+I cannot download my digital hall ticket from the portal.,technical_support,project_synthetic
+"The geyser in my bathroom gives electric shocks, please fix urgently",hostel,uploaded_contribution
+"Software installation on lab PCs blocked, need admin permission for Python",technical_support,uploaded_contribution
+I cannot attach more than one file to a helpdesk request.,technical_support,project_synthetic
+My browser cannot open the online examination page.,technical_support,project_synthetic
+The laboratory evaluation marks have not been published.,academics,project_synthetic
+"Name spelling on my degree certificate is wrong, how can I correct it?",administration,uploaded_contribution
+The common refrigerator on our floor is not cooling.,hostel,project_synthetic
+My attendance for the programming laboratory is missing.,academics,project_synthetic
+Application for a refund of the transport fee since I moved into the hostel,administration,uploaded_contribution
+I have not received my student identity card.,administration,project_synthetic
+Cannot log into Moodle after the new semester update,technical_support,uploaded_contribution
+Hot water is not coming in bathrooms since the weekend,hostel,uploaded_contribution
+The QR attendance scanner says my device is not supported.,technical_support,project_synthetic
+Mobile hotspot works but campus wifi doesn't even show my account active,technical_support,uploaded_contribution
+"Mess hygiene is terrible, found a hair in my food for the third time this week",hostel,uploaded_contribution
+I need an extension for the database management assignment.,academics,project_synthetic
+"Request for room swap, my roommate snores and I cannot sleep before exams",hostel,uploaded_contribution
+Migration certificate required for transferring to another university,administration,uploaded_contribution
+Hostel inmates in room 110 are noisy at night and ignoring warnings,hostel,uploaded_contribution
+The hostel study hall is locked during its listed opening hours.,hostel,project_synthetic
+"Yearly bus pass amount is different from the notice, need clarification from the transport office",administration,uploaded_contribution
+I need a stamped copy of the university academic calendar for a visa file.,administration,project_synthetic
+Can I get an OD for the hackathon at IIT? I have the invitation letter ready.,academics,uploaded_contribution
+Smartcard not working at library entry gate,technical_support,uploaded_contribution
+The campus network disconnects every few minutes.,technical_support,project_synthetic
+"Syllabus for the new elective hasn't been shared on LMS, no one knows what to study",academics,uploaded_contribution
+The marks for my continuous assessment are missing from the semester grade sheet.,academics,curated_boundary
+My final grade changed after the result was first published.,academics,project_synthetic
+Captive portal wifi page keeps showing certificate warning on my phone,technical_support,uploaded_contribution
+"Tuition fee installment request, family facing financial difficulty",administration,uploaded_contribution
+"Wardens have shifted our mess table timing, now dinner closes before evening labs end",hostel,uploaded_contribution
+Was allotted a triple room instead of double as per my application,hostel,uploaded_contribution
+My laptop cannot connect to the institute VPN.,technical_support,project_synthetic
+LMS quiz page froze at question 12 and timer kept running. I got logged out and lost my answers.,technical_support,uploaded_contribution
+My account is locked after several failed login attempts.,technical_support,project_synthetic
+The student bank account details need administrative verification.,administration,project_synthetic
+I need information about the hostel vacation checkout process.,hostel,project_synthetic
+The mosquito mesh on my room window is torn and insects are entering at night.,hostel,curated_boundary
+The campus network blocks access to an approved learning site.,technical_support,project_synthetic
+The corridor lights in my hostel wing are not working.,hostel,project_synthetic
+I want to request a duplicate student identity card.,administration,project_synthetic
+The login page keeps saying my account does not exist.,technical_support,project_synthetic
+AC in my room leaking water onto the bed,hostel,uploaded_contribution
+"Email says 'authentication failed' on Outlook, webmail works fine",technical_support,uploaded_contribution
+"WiFi disconnects every 10 minutes in hostel block A, can't join my online class",technical_support,uploaded_contribution
+My backlog examination form shows the wrong subject.,academics,project_synthetic
+How to get 75% attendance waiver for the sports meet? Coach gave me the letter.,academics,uploaded_contribution
+My admission confirmation letter has not arrived by email or post.,administration,project_synthetic
+My ERP login OTP is not arriving on registered mobile number,technical_support,uploaded_contribution
+I need an official receipt for the examination fee paid at the counter.,administration,project_synthetic
+"Wifi in library very slow, can't download research papers",technical_support,uploaded_contribution
+"Character certificate needed for passport verification, kindly issue it",administration,uploaded_contribution
+"Power cut in D block since evening, no backup working",hostel,uploaded_contribution
+Request for fee concession certificate to submit to the bank,administration,uploaded_contribution
+"Can't upload assignment on LMS, the submit button is greyed out and deadline is in an hour",technical_support,uploaded_contribution
+"My roll number is wrong in the bonafide you gave me, please reissue",administration,uploaded_contribution
+The water tank is overflowing near the hostel entrance.,hostel,project_synthetic
+My parent contact number is incorrect in the student profile.,administration,project_synthetic
+My guardian's name is spelled incorrectly on the student record.,administration,project_synthetic
+What to do if I miss an internal exam due to a bus accident?,academics,uploaded_contribution
+The student dashboard shows a blank page after login.,technical_support,project_synthetic
+"Not able to connect to campus wifi from my phone, laptop works fine",technical_support,uploaded_contribution
+My answer script scan is not available for the rechecking process.,academics,project_synthetic
+Where can I get my provisional certificate? Office keeps sending me back and forth.,administration,uploaded_contribution
+The questions in the unit test were not from the syllabus and the faculty is unwilling to discuss,academics,uploaded_contribution
+The mobile application crashes when I open my profile.,technical_support,project_synthetic
+My student email's two-factor authentication keeps failing even when the code is correct.,technical_support,curated_boundary
+My university account shows an unexpected authentication error.,technical_support,project_synthetic
+My room cleaning request has been pending for three days.,hostel,project_synthetic
+The campus Wi Fi login page does not load on my phone.,technical_support,project_synthetic
+The course registration page says I have exceeded the credit limit.,academics,project_synthetic
+Mess served stale rice today and half the floor got stomach upset. Please inspect the kitchen urgently.,hostel,uploaded_contribution
+"Please install a curtain rod, the sunlight in my room is unbearable in the morning",hostel,uploaded_contribution
+"Projector in room AB2-105 not detecting laptop, class is waiting",technical_support,uploaded_contribution
+The VPN client disconnects whenever I open the institute intranet.,technical_support,project_synthetic
